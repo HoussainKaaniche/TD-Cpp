@@ -1,13 +1,13 @@
-#include"wind_sensor.h"
+#include "wind_sensor.h"
 #include"sensor.h"
 #include <iostream>
 
 WindSensor::WindSensor(int _bladeCount) : bladeCount(_bladeCount) {}
 
-string WindSensor::getType() const {
+string WindSensor::getType() {
     return "wind";
 }
 
-void WindSensor::printInfo() const {
+void WindSensor::printInfo() {
     cout << "Blade count :" << bladeCount;
 }

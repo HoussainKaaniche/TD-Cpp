@@ -12,8 +12,8 @@ class WindSensor : public Sensor {
         int bladeCount;
     public :
         WindSensor(int bladeCount);
-        string getType() const override;
-        void printInfo() const override;
+        string getType() override;
+        void printInfo() override;
 };
 
 #endif
